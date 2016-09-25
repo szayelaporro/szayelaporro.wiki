@@ -1,0 +1,16 @@
+¤=end section
+versioning:
+launcher: 1.0
+multiclientbar: 0.0
+¤
+launcher_firstlinkchain:
+¤
+launcher_otherlinkchain:
+¤
+launcher_other:
+¤
+KEY:
+{mykey}
+{user1}
+{user2}
+{last} 1 0 0
