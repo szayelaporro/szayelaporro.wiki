@@ -1,4 +1,3 @@
-¤=end section
 versioning:
 launcher: 1.0
 multiclientbar: 0.0
